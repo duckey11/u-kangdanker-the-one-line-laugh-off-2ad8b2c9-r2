@@ -8,7 +8,7 @@ Deterministic: the same bytes on every run, stdlib only.
 import os
 import stat
 
-ENTRY = "After 45 minutes, I reach the front. The cashier hands me ticket 1, for tomorrow."
+ENTRY = "After 45 minutes, I reach the front. The cashier slides me ticket 1, for tomorrow."
 
 OUTPUT_DIR = "/output"
 OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
